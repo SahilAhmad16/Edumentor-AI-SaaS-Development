@@ -1,0 +1,16 @@
+{
+  "name": "EduMentor AI",
+  "short_name": "EduMentor",
+  "description": "AI-powered career mentor and learning coach platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/images/edumentor-hero.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
